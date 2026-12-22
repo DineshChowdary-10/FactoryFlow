@@ -1,0 +1,433 @@
+export const PROJECT_STATUSES = [
+  'Planning',
+  'In Progress',
+  'On Track',
+  'At Risk',
+  'Completed',
+];
+
+export const projectPerformanceData = [
+  { month: 'Jul', planned: 72, actual: 69, quality: 96.2 },
+  { month: 'Aug', planned: 78, actual: 76, quality: 97.1 },
+  { month: 'Sep', planned: 82, actual: 84, quality: 97.8 },
+  { month: 'Oct', planned: 86, actual: 83, quality: 97.4 },
+  { month: 'Nov', planned: 90, actual: 91, quality: 98.3 },
+  { month: 'Dec', planned: 94, actual: 93, quality: 98.7 },
+];
+
+export const productionOutputData = [
+  { line: 'Line A', output: 1240, target: 1300, efficiency: 95 },
+  { line: 'Line B', output: 980, target: 1000, efficiency: 98 },
+  { line: 'Line C', output: 860, target: 950, efficiency: 91 },
+  { line: 'Line D', output: 1120, target: 1150, efficiency: 97 },
+  { line: 'Line E', output: 740, target: 850, efficiency: 87 },
+];
+
+export const recentActivities = [
+  {
+    id: 1,
+    title: 'Batch #FF-4082 passed final QA inspection',
+    description: 'Precision CNC Housing line cleared with 99.2% First Pass Yield.',
+    time: '12 min ago',
+    tone: 'green',
+  },
+  {
+    id: 2,
+    title: 'Material delivery delayed on Line C',
+    description: 'Ti-6Al-4V billet shipment from NordMetal shifted by 18 hours.',
+    time: '48 min ago',
+    tone: 'amber',
+  },
+  {
+    id: 3,
+    title: 'Assembly schedule updated for Apex Robotics',
+    description: 'Milestone FAT-02 moved to Dec 28 to align with customer QA team.',
+    time: '2 hrs ago',
+    tone: 'blue',
+  },
+  {
+    id: 4,
+    title: 'Preventive maintenance completed on CNC-07',
+    description: 'Spindle calibration verified within ±0.004 mm tolerance band.',
+    time: '4 hrs ago',
+    tone: 'teal',
+  },
+  {
+    id: 5,
+    title: 'ISO 9001:2015 audit dossier uploaded',
+    description: 'Q4 compliance package approved by Plant Quality Director.',
+    time: 'Yesterday',
+    tone: 'navy',
+  },
+];
+
+export const upcomingMilestones = [
+  {
+    id: 1,
+    month: 'DEC',
+    day: '24',
+    title: 'Factory Acceptance Test — Actuator Line',
+    project: 'Apex Robotics Automation',
+    owner: 'Elena Vance',
+    status: 'On Track',
+  },
+  {
+    id: 2,
+    month: 'DEC',
+    day: '28',
+    title: 'First Article Inspection (FAI)',
+    project: 'AeroDrive Turbine Housing',
+    owner: 'Marcus Chen',
+    status: 'At Risk',
+  },
+  {
+    id: 3,
+    month: 'JAN',
+    day: '04',
+    title: 'Batch 2 Cold-Roll Dispatch',
+    project: 'VoltGrid Battery Enclosure',
+    owner: 'Priya Nair',
+    status: 'In Progress',
+  },
+  {
+    id: 4,
+    month: 'JAN',
+    day: '11',
+    title: 'Final Packaging & Export Clearance',
+    project: 'Helios Solar Inverter Frame',
+    owner: 'David Miller',
+    status: 'On Track',
+  },
+];
+
+export const productionLines = [
+  {
+    id: 'LN-A1',
+    name: 'Precision CNC Line A',
+    product: 'Turbine Housings',
+    shift: 'Shift 1 (06:00–14:00)',
+    operator: 'R. Alvarez',
+    oee: 94.2,
+    output: 1240,
+    target: 1300,
+    status: 'Running',
+  },
+  {
+    id: 'LN-B2',
+    name: 'Robotic Welding Line B',
+    product: 'EV Battery Trays',
+    shift: 'Shift 1 (06:00–14:00)',
+    operator: 'K. Patel',
+    oee: 91.8,
+    output: 980,
+    target: 1000,
+    status: 'Running',
+  },
+  {
+    id: 'LN-C3',
+    name: 'Surface Finishing Line C',
+    product: 'Anodized Enclosures',
+    shift: 'Shift 2 (14:00–22:00)',
+    operator: 'J. Novak',
+    oee: 78.5,
+    output: 860,
+    target: 950,
+    status: 'Material Wait',
+  },
+  {
+    id: 'LN-D4',
+    name: 'Final Assembly Line D',
+    product: 'Industrial Actuators',
+    shift: 'Shift 1 (06:00–14:00)',
+    operator: 'M. Tanaka',
+    oee: 96.1,
+    output: 1120,
+    target: 1150,
+    status: 'Running',
+  },
+  {
+    id: 'LN-E5',
+    name: 'Packaging & Testing Line E',
+    product: 'Smart Controller Units',
+    shift: 'Maintenance Window',
+    operator: 'L. Brooks',
+    oee: 64.0,
+    output: 740,
+    target: 850,
+    status: 'Maintenance',
+  },
+];
+
+export const hourlyOutputData = [
+  { hour: '06:00', units: 210, target: 220 },
+  { hour: '08:00', units: 235, target: 220 },
+  { hour: '10:00', units: 228, target: 220 },
+  { hour: '12:00', units: 198, target: 210 },
+  { hour: '14:00', units: 242, target: 220 },
+  { hour: '16:00', units: 231, target: 220 },
+  { hour: '18:00', units: 216, target: 220 },
+];
+
+export const qualityDefectsData = [
+  { category: 'Dimensional', count: 14 },
+  { category: 'Surface', count: 9 },
+  { category: 'Weld Seam', count: 7 },
+  { category: 'Fastener', count: 5 },
+  { category: 'Packaging', count: 3 },
+];
+
+export const qualityTrendData = [
+  { week: 'W45', fpy: 97.6, target: 98.0 },
+  { week: 'W46', fpy: 98.1, target: 98.0 },
+  { week: 'W47', fpy: 97.9, target: 98.0 },
+  { week: 'W48', fpy: 98.5, target: 98.0 },
+  { week: 'W49', fpy: 98.7, target: 98.0 },
+  { week: 'W50', fpy: 99.1, target: 98.0 },
+];
+
+export const qualityInspections = [
+  {
+    id: 'INS-9041',
+    batch: 'FF-4082',
+    product: 'Precision CNC Housing',
+    inspector: 'S. Kulkarni',
+    sampleSize: 120,
+    passed: 119,
+    date: '2026-12-22',
+    status: 'Approved',
+  },
+  {
+    id: 'INS-9040',
+    batch: 'FF-4079',
+    product: 'VoltGrid Battery Frame',
+    inspector: 'H. Lindqvist',
+    sampleSize: 80,
+    passed: 78,
+    date: '2026-12-21',
+    status: 'Approved',
+  },
+  {
+    id: 'INS-9039',
+    batch: 'FF-4074',
+    product: 'AeroDrive Shaft Seal',
+    inspector: 'A. Moreau',
+    sampleSize: 60,
+    passed: 54,
+    date: '2026-12-21',
+    status: 'Hold',
+  },
+  {
+    id: 'INS-9038',
+    batch: 'FF-4071',
+    product: 'Helios Inverter Chassis',
+    inspector: 'D. Okafor',
+    sampleSize: 100,
+    passed: 100,
+    date: '2026-12-20',
+    status: 'Approved',
+  },
+  {
+    id: 'INS-9037',
+    batch: 'FF-4068',
+    product: 'Modular Valve Manifold',
+    inspector: 'S. Kulkarni',
+    sampleSize: 50,
+    passed: 43,
+    date: '2026-12-19',
+    status: 'Rework',
+  },
+];
+
+export const shipments = [
+  {
+    id: 'SHP-3018',
+    supplier: 'NordMetal Alloys GmbH',
+    material: 'Ti-6Al-4V Billet Stock',
+    qty: '4,200 kg',
+    eta: '2026-12-23',
+    carrier: 'DHL Freight EU',
+    status: 'Delayed',
+  },
+  {
+    id: 'SHP-3017',
+    supplier: 'Kuroda Precision Co.',
+    material: 'Linear Guide Rails',
+    qty: '340 units',
+    eta: '2026-12-22',
+    carrier: 'FedEx Priority',
+    status: 'In Transit',
+  },
+  {
+    id: 'SHP-3016',
+    supplier: 'VoltCore Polymers',
+    material: 'Flame-Retardant Housing Resin',
+    qty: '1,800 kg',
+    eta: '2026-12-22',
+    carrier: 'Maersk Inland',
+    status: 'Delivered',
+  },
+  {
+    id: 'SHP-3015',
+    supplier: 'Apex Fasteners Inc.',
+    material: 'M8 Stainless Torque Bolts',
+    qty: '25,000 pcs',
+    eta: '2026-12-24',
+    carrier: 'UPS Supply Chain',
+    status: 'On Track',
+  },
+  {
+    id: 'SHP-3014',
+    supplier: 'Bavaria Optics AG',
+    material: 'Laser Calibration Sensors',
+    qty: '48 units',
+    eta: '2026-12-21',
+    carrier: 'DHL Express',
+    status: 'Delivered',
+  },
+];
+
+export const suppliers = [
+  { name: 'Kuroda Precision Co.', category: 'Motion Control', otd: 98.4, rating: 4.9, leadDays: 6 },
+  { name: 'VoltCore Polymers', category: 'Raw Materials', otd: 96.1, rating: 4.7, leadDays: 4 },
+  { name: 'Apex Fasteners Inc.', category: 'Hardware', otd: 97.5, rating: 4.8, leadDays: 3 },
+  { name: 'NordMetal Alloys GmbH', category: 'Specialty Metals', otd: 84.2, rating: 4.1, leadDays: 11 },
+  { name: 'Bavaria Optics AG', category: 'Sensors', otd: 99.0, rating: 4.9, leadDays: 7 },
+];
+
+export const serviceTickets = [
+  {
+    id: 'SRV-1192',
+    customer: 'Apex Robotics',
+    product: 'Actuator Module AX-90',
+    issue: 'Encoder drift after 4,000 cycles',
+    priority: 'High',
+    assigned: 'Field Team North',
+    updated: '2026-12-22',
+    status: 'In Progress',
+  },
+  {
+    id: 'SRV-1191',
+    customer: 'VoltGrid Energy',
+    product: 'Battery Enclosure VG-4',
+    issue: 'Gasket replacement request',
+    priority: 'Medium',
+    assigned: 'Support Desk A',
+    updated: '2026-12-21',
+    status: 'Open',
+  },
+  {
+    id: 'SRV-1190',
+    customer: 'Helios Power Systems',
+    product: 'Inverter Chassis HP-200',
+    issue: 'Firmware calibration guidance',
+    priority: 'Low',
+    assigned: 'R. Mehta',
+    updated: '2026-12-20',
+    status: 'Resolved',
+  },
+  {
+    id: 'SRV-1189',
+    customer: 'AeroDrive Dynamics',
+    product: 'Turbine Housing TD-7',
+    issue: 'Torque spec certificate copy',
+    priority: 'Low',
+    assigned: 'QA Records',
+    updated: '2026-12-19',
+    status: 'Resolved',
+  },
+  {
+    id: 'SRV-1188',
+    customer: 'Meridian MedTech',
+    product: 'Fluid Manifold MM-12',
+    issue: 'Pressure test variance under load',
+    priority: 'High',
+    assigned: 'Engineering Lab',
+    updated: '2026-12-18',
+    status: 'Escalated',
+  },
+];
+
+export const documentsList = [
+  {
+    id: 'DOC-501',
+    name: 'AX-90 Assembly Drawing Rev D.pdf',
+    category: 'Engineering',
+    project: 'Apex Robotics Automation',
+    owner: 'Elena Vance',
+    size: '4.8 MB',
+    updated: '2026-12-21',
+    status: 'Approved',
+  },
+  {
+    id: 'DOC-502',
+    name: 'ISO 9001:2015 Q4 Audit Package.pdf',
+    category: 'Compliance',
+    project: 'Plant-Wide QMS',
+    owner: 'S. Kulkarni',
+    size: '12.4 MB',
+    updated: '2026-12-20',
+    status: 'Approved',
+  },
+  {
+    id: 'DOC-503',
+    name: 'Line C Surface Finishing SOP v3.2.pdf',
+    category: 'SOP',
+    project: 'VoltGrid Battery Enclosure',
+    owner: 'J. Novak',
+    size: '2.1 MB',
+    updated: '2026-12-19',
+    status: 'Under Review',
+  },
+  {
+    id: 'DOC-504',
+    name: 'FAI Report — Batch FF-4074.xlsx',
+    category: 'Quality',
+    project: 'AeroDrive Turbine Housing',
+    owner: 'A. Moreau',
+    size: '1.6 MB',
+    updated: '2026-12-18',
+    status: 'Approved',
+  },
+  {
+    id: 'DOC-505',
+    name: 'Packaging & Export Spec EU-2026.pdf',
+    category: 'Logistics',
+    project: 'Helios Solar Inverter Frame',
+    owner: 'David Miller',
+    size: '3.2 MB',
+    updated: '2026-12-17',
+    status: 'Approved',
+  },
+  {
+    id: 'DOC-506',
+    name: 'Supplier SLA Agreement — NordMetal.pdf',
+    category: 'Compliance',
+    project: 'Supply Chain Ops',
+    owner: 'P. Sharma',
+    size: '980 KB',
+    updated: '2026-12-15',
+    status: 'Draft',
+  },
+];
+
+export const analyticsMonthlyData = [
+  { month: 'Jul', oee: 84, otd: 91, costIndex: 102, utilization: 81 },
+  { month: 'Aug', oee: 86, otd: 93, costIndex: 99, utilization: 84 },
+  { month: 'Sep', oee: 88, otd: 94, costIndex: 97, utilization: 87 },
+  { month: 'Oct', oee: 87, otd: 92, costIndex: 98, utilization: 86 },
+  { month: 'Nov', oee: 91, otd: 96, costIndex: 94, utilization: 90 },
+  { month: 'Dec', oee: 93, otd: 97, costIndex: 92, utilization: 92 },
+];
+
+export const plantComparisonData = [
+  { plant: 'Pune Plant', efficiency: 94, quality: 99.1, delivery: 97 },
+  { plant: 'Stuttgart Hub', efficiency: 91, quality: 98.8, delivery: 96 },
+  { plant: 'Austin Facility', efficiency: 88, quality: 98.2, delivery: 93 },
+  { plant: 'Osaka Annex', efficiency: 95, quality: 99.4, delivery: 98 },
+];
+
+export const defectPieData = [
+  { name: 'Zero Defect Pass', value: 94.6 },
+  { name: 'Minor Rework', value: 3.9 },
+  { name: 'Scrap / Hold', value: 1.5 },
+];
